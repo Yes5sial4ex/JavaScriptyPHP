@@ -1,0 +1,164 @@
+/* =========================================
+   1. CONFIGURACIÓN GENERAL Y MARCO DE PÁGINA
+   ========================================= */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 850px;
+  margin: 20px auto;
+  border: 2px solid #163266;
+  color: #222222;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+  color: #163266;
+  margin-top: 0;
+}
+
+/* =========================================
+   2. CABECERA CON LOGO Y TÍTULO
+   ========================================= */
+header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px 30px;
+}
+
+header img {
+  width: 90px;
+  height: auto;
+}
+
+header h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+/* =========================================
+   3. MENÚ DE NAVEGACIÓN
+   ========================================= */
+nav {
+  background: #c2dcf7;
+  padding: 10px 30px;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0b5ed7;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+nav a:first-child {
+  background: #0b5ed7;
+  color: #ffffff;
+}
+
+/* =========================================
+   4. FOTO PANORÁMICA Y PÁRRAFO INICIAL
+   ========================================= */
+main > img:first-of-type{
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
+  margin-top: 10px;
+  display: block;
+}
+
+main > p:first-of-type {
+  padding: 15px 30px 0 30px;
+  line-height: 1.5;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #b8cce4;
+  margin: 20px 30px;
+  clear: both;
+}
+/* 2. Solo la ÚLTIMA imagen (el icono) mide 16px y va al lado del texto */
+main > img:last-of-type {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 5px;
+}
+
+/* =========================================
+   5. SECCIÓN 1: LISTA (IZQ) + ASIDE FUERA (DER)
+   ========================================= */
+main > section:first-of-type {
+  float: left;
+  width: 55%;
+  padding-left: 30px;
+}
+
+main > aside {
+  float: right;
+  padding-right: 30px;
+  margin-top: 15px;
+}
+
+/* =========================================
+   6. SECCIÓN 2: LISTA Y ASIDE DENTRO DE SECTION
+   ========================================= */
+main > section:last-of-type {
+  padding: 0 30px;
+  position: relative; /* Sirve de guía para colocar su foto a la derecha */
+}
+
+main > section:last-of-type aside {
+  position: absolute;
+  right: 30px;
+  top: 15px;
+}
+
+/* =========================================
+   7. TAMAÑO IDÉNTICO PARA AMBAS FOTOS
+   ========================================= */
+aside img {
+  width: 260px;
+  height: 155px;
+  object-fit: cover;
+  display: block;
+}
+
+section ul, section ol {
+  line-height: 1.7;
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+/* =========================================
+   8. ENLACE FINAL Y PIE DE PÁGINA
+   ========================================= */
+main > p:last-of-type {
+  padding: 25px 30px 5px 30px;
+  margin: 0;
+}
+
+main > a {
+  color: #0b5ed7;
+  font-weight: bold;
+  padding-left: 30px;
+}
+
+footer {
+  background: #c2dcf7;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #163266;
+}
+
+footer p {
+  display: inline; /* Pone tus dos <p> en la misma línea */
+  margin: 0 5px;
+}

@@ -1,0 +1,40 @@
+linux
+
+Comandos de terminal (Bash)
+
+• pwd: muestra la ruta de la carpeta actual.
+• ls o ll: lista los archivos y carpetas del directorio actual.
+• cd <carpeta>: cambia de carpeta (cd .. sube un nivel).
+• mkdir <carpeta>: crea una nueva carpeta.
+• touch <archivo>: crea un archivo vacío.
+• cat <archivo>: muestra el contenido de un archivo.
+• clear o Ctrl + L: limpia la pantalla de la terminal.
+
+Configuración y arranque
+
+• git config --global user.name "Tu Nombre": configura tu nombre de autor.
+• git config --global user.email "tu@correo.com": configura tu correo electrónico.
+• git init: inicializa un repositorio Git en la carpeta actual.
+• git clone <url>: descarga una copia local de un repositorio remoto.
+
+Flujo de trabajo local
+
+• git status: muestra archivos modificados, preparados (staging) o sin seguimiento.
+• git add <archivo> o git add .: pasa cambios al área de preparación.
+• git commit -m "mensaje": guarda una instantánea de los cambios preparados en el historial local.
+• git log: muestra el historial de commits.
+• git diff: muestra las diferencias entre cambios no confirmados o commits.
+
+Ramas y cambios
+
+• git branch: lista, crea o elimina ramas.
+• git checkout <rama> o git checkout -b <nueva-rama>: cambia de rama o crea una nueva y cambia a ella.
+• git merge <rama>: fusiona los cambios de otra rama en la rama actual.
+• git reset / git revert: deshace cambios o revierte commits según el caso.
+
+Trabajo remoto
+
+• git remote -v: muestra los repositorios remotos configurados.
+• git fetch: descarga cambios del remoto sin fusionarlos automáticamente.
+• git pull: descarga y fusiona los cambios del remoto en tu rama actual.
+• git push: sube tus commits locales al repositorio remoto

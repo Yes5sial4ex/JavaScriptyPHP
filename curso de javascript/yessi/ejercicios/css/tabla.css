@@ -1,0 +1,43 @@
+/* Estilo general de la tabla */
+.tabla-azul-cuadricula {
+  width: 100%;
+  max-width: 500px;
+  border-collapse: collapse; /* Une los bordes para evitar líneas dobles */
+  margin: 20px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+}
+
+/* Título de la tabla */
+.tabla-azul-cuadricula caption {
+  font-size: 1.25em;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #1e3a8a; /* Azul oscuro */
+  text-align: left;
+}
+
+/* Encabezados en azul */
+.tabla-azul-cuadricula thead th {
+  background-color: #2563eb; /* Azul vibrante */
+  color: #ffffff;
+  text-align: left;
+  border: 1px solid #1d4ed8;
+}
+
+/* Cuadrícula completa y espaciado */
+.tabla-azul-cuadricula th,
+.tabla-azul-cuadricula td {
+  padding: 12px 15px;
+  border: 1px solid #cbd5e1; /* Borde en los 4 lados */
+}
+
+/* Efecto cebra suave para futuras filas */
+.tabla-azul-cuadricula tbody tr:nth-of-type(even) {
+  background-color: #f8fafc;
+}
+
+/* Resaltado azul muy claro al pasar el ratón */
+.tabla-azul-cuadricula tbody tr:hover {
+  background-color: #eff6ff;
+}

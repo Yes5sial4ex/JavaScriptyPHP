@@ -1,0 +1,66 @@
+/* Hacemos visibles <html> y <head>, que normalmente están ocultos */
+html, head {
+  display: block;
+}
+
+/* Caja principal azul claro (<html>) */
+html {
+  background-color: #dbeeff;
+  border: 2px solid #5c9ce6;
+  padding: 15px;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+/* Caja superior rosada (<head>) */
+head {
+  background-color: #ffdce0;
+  border: 2px solid #d9534f;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+/* Hacemos visibles las etiquetas internas del <head> */
+meta, title, link, script {
+  display: block;
+}
+
+/* Caja interior del <head> */
+.caja-head {
+  border: 1px solid #d9534f;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* Caja inferior verde (<body>) */
+body {
+  background-color: #d9f7d6;
+  border: 2px solid #4a7ebb;
+  padding: 15px;
+  margin: 0;
+}
+
+/* Resto de etiquetas verdes dentro del <body> */
+header, nav, main, section, article, aside, footer {
+  border: 2px solid #4a7ebb;
+  background-color: #d9f7d6;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+/* Contenedor flexible para <main> y <aside> */
+.contenedor-central {
+  display: flex;
+  gap: 10px;
+}
+
+main {
+  flex: 3;
+}
+
+aside {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

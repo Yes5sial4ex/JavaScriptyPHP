@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!--se cambia esta linea de codigo en caso de que nop ponga lang= es-->
+<html lang="es">
+<!--lo que guia como se ve  y funciona la pagina-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--aqui aparece el nombre con el que se abrira la pagina-->
+    <title>Ejercicio 11</title>
+    <!--incrustar codigo ejecutable JavaScript-->
+    <!--sirve para enlazar estilos css-->
+
+</head>
+<!--cuerpo de la pagina-->
+
+<body>
+    <!--cabecera de la pagina web-->
+    <header>
+        <h1>Ejercicio 11</h1>
+    </header>
+    <!--zona de navegacion para ir a otras paginas que formen parte de la pagina web-->
+    <nav></nav>
+
+    <main>
+        <h2>El cajero automático</h2>
+        <p>Tu banco te encarga el programa de un cajero. El cliente empieza con un saldo de <strong>1.000 €</strong>.</p>
+        <p>Al iniciar, el cajero muestra este menú:</p>
+        <h3>¿Qué operación quieres realizar?</h3>
+        <ol>
+            <li>Consultar saldo</li>
+            <li>Retirar dinero</li>
+            <li>Ingresar dinero</li>
+            <li>Salir</li>
+        </ol>
+        <ul>
+            <li>Si elige 1, muestra el saldo actual.</li>
+            <li>Si elige 2, pide la cantidad a retirar. </li>
+            <ul>
+                <li>Si hay saldo suficiente, réstala.</li>
+                <li>Si no, muestra <strong>"Saldo insuficiente"</strong>.</li>
+            </ul>
+            <li>Si elige 3, pide la cantidad a ingresar y súmala al saldo.</li>
+            <li>Si elige 4, muestra <strong>"Gracias por usar nuestro cajero"</strong>  y termina.</li>
+            <li>Si elige otra opción, muestra un mensaje de error.</li>
+        </ul>
+
+        <p><strong>Importante:</strong> el menú debe volver a aparecer tras cada operación hasta que el usuario elija la opción 4. Usa un
+            bucle while.</p>
+        </section>
+    </main>
+
+    <script src="console.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+body {
+    font-family: Lobster, Script;
+    background-color: #00ffee1c;
+    margin: 30px;
+    padding: 30px;
+}
+
+h1 {
+    color: #1100ff;
+    text-align: center;
+}
+
+p {
+    color: #555;
+    font-size: 18px;
+}
+
+.caja {
+    border: 6px solid #ddd;
+    padding: 15px;
+    margin: 10px;
+    background-color: white;
+    border-radius: 5px;
+    max-width: 400px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 40px auto;
+}
+url {
+    color: #ff4800;
+    text-decoration: underline;
+        font-family: Lobster, Script;
+        background-color: #00ffee1c;
+        margin: 60px;
+        padding: 40px;
+}
+
+

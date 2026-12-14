@@ -1,0 +1,16 @@
+<etiqueta>contenido</etiqueta>
+h1- titulo principar
+h2- subtitulo
+h3- sub
+p- Parrafos
+a- 
+	a href- insertar url
+		(href=)- es un atributo
+
+li- viñeta
+ul- lista desordenada
+	Las viñetas son puntos
+ol- lista ordenada
+	las viñetas son numeros
+
+img src- insertar imagen

@@ -1,0 +1,63 @@
+/* Estilos generales y paleta de colores */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  font-weight: bold;
+  text-align: center;
+}
+
+body {
+  background-color: #2c353d; /* Fondo oscuro */
+  padding: 15px;
+  min-height: 100vh;
+  
+  /* LA MAGIA DE CSS GRID */
+  display: grid;
+  gap: 15px; /* Separación entre bloques */
+  grid-template-columns: 1fr 2fr; /* Columna izquierda (1 parte) y derecha (2 partes) */
+  grid-template-rows: auto auto 1fr auto; /* Altura de cada fila */
+  grid-template-areas:
+    "header header"
+    "nav    nav"
+    "aside  main"
+    "footer footer";
+}
+
+/* Asignación de áreas */
+header { grid-area: header; background-color: #e6eff8; padding: 15px; }
+nav    { grid-area: nav;    background-color: #8ce0d2; padding: 15px; }
+aside  { grid-area: aside;  background-color: #e6eff8; padding: 15px; display: flex; align-items: center; justify-content: center; }
+footer { grid-area: footer; background-color: #8ce0d2; padding: 15px; }
+
+/* Contenedor principal y sus hijos */
+main {
+  grid-area: main;
+  background-color: #e6eff8;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+article {
+  background-color: #2c353d;
+  color: white;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+figure, p {
+  background-color: #e6eff8;
+  color: black;
+  padding: 15px;
+}
+
+section {
+  background-color: #2c353d;
+  color: white;
+  padding: 15px;
+}

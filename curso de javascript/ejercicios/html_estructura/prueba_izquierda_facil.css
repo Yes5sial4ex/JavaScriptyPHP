@@ -1,0 +1,47 @@
+/* 1. Hacemos visibles todas las etiquetas (incluyendo head y sus hijos) */
+html, head, meta, title, link, script {
+  display: block;
+}
+
+/* 2. Estilo base común para todas las cajas */
+html, head, body, header, nav, main, section, article, aside, footer {
+  padding: 15px;
+  margin-bottom: 10px;
+  font-family: sans-serif;
+  text-align: center;
+  border: 2px solid #4a7ebb;
+  background-color: #d9f7d6; /* Verde por defecto para todo */
+}
+
+/* 3. Cambiamos solo el color de las excepciones (<html> y <head>) */
+html {
+  background-color: #dbeeff;
+  border-color: #5c9ce6;
+}
+
+header {
+  background-color: #ffdce0;
+  border-color: #d9534f;
+}
+
+.caja-head {
+  border: 1px solid #d9534f;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* 4. Ponemos <main> y <aside> uno al lado del otro */
+.contenedor-central {
+  display: flex;
+  gap: 10px;
+}
+
+main  { width: 75%; }
+aside { width: 25%; }
+/* Separamos y damos forma de cajita a las etiquetas del <head> */
+meta, title, link, script {
+  padding: 8px;
+  margin-top: 8px;
+  border: 1px solid #d9534f;
+  background-color: #fff0f2; /* Un rosado más claro para que resalten */
+}
