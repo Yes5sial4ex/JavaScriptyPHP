@@ -109,3 +109,13 @@ let convertirAMayusculas = (texto) => {
 // Llamar a la funcion
 console.log(convertirAMayusculas("hola, soy una cadena de texto"));
 console.log("final de funcion");
+
+// variable global acceder atraves de una funcion
+let numero= prompt("introduce un numero:")
+function doblarNumero(){
+    
+       return numero * 2;
+
+}
+    console.log(numero);
+    
